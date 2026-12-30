@@ -2,6 +2,8 @@
 
 Interactive Morse trainer: a gold-on-black binary tree. Tap for a dit, hold for a dash, and watch the path light.
 
+First prototype video (28 August 2026): [watch on X](https://x.com/FaceForGames/status/2093399334939210112)
+
 This prototype is not listed on FaceForGames.com.
 
 ## Play
